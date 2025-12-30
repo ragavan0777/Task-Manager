@@ -1,0 +1,100 @@
+/* --------------------------------------
+task list container allignment and styles
+-----------------------------------------
+ */
+.merge-li-and-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--task-bg);
+    margin: 0.5em 0;
+    gap:1em;
+    font-size: 1em;
+    border-radius: 5px;
+    padding: 0.5em 1em;
+    transition: 0.3s ease;
+}
+.merge-li-and-buttons:hover {
+    background-color: var(--task-hover);
+    transform: scale(1.02);
+}
+
+/* -----Checkbox----- */
+.checkbox-class {
+    background-color: transparent;
+}
+.checkbox {
+    width: 1.4em;
+    height: 1.4em;
+    accent-color: var(--accent-yellow);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Task text */
+.merge-li-and-buttons li {
+    list-style: none;
+    background-color: var(--task-bg);
+    margin-left: 0.5em;
+    font-size: 1.2em;
+   
+}
+
+/* Edit & Delete buttons container */
+.edit-and-delete {
+    display: flex;
+    gap: 0.5em;
+    background-color: transparent;
+}
+
+
+/* Button styles */
+.edit-button-btn {
+    background-color: var(--edit-btn);
+    border: none;
+    border-radius: 0.3em;
+    padding: 0.6em 1em;
+    cursor: pointer;
+    font-size: 1em;
+    transition: 0.3s ease;
+}
+.edit-button-btn:hover {
+    background-color: var(--accent-pink);
+    transform: scale(1.05);
+}
+
+.delete-button-btn {
+    background-color: var(--delete-btn);
+    border: none;
+    border-radius: 0.3em;
+    padding: 0.6em 1em;
+    cursor: pointer;
+    font-size: 1em;
+    transition: 0.3s ease;
+}
+.delete-button-btn:hover {
+    background-color:var(--accent-yellow);
+    transform: scale(1.05);
+}
+
+/* Completed State */
+.completed {
+    background-color: var(--completed-bg);
+    filter: blur(0.5px) brightness(0.9);
+    opacity: 0.8;
+    transition: 0.4s ease;
+}
+
+.completed li{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.completed .edit-button-btn,
+.completed .delete-button-btn {
+    background-color: #bdbdbd;
+    color: white;
+    cursor: not-allowed;
+}
+
+

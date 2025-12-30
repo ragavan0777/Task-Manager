@@ -1,0 +1,103 @@
+/* ------------------------------
+   COLOR PALETTE
+--------------------------------*/
+:root {
+    --bg-main: rgb(107, 193, 250);
+    --bg-body: rgb(233, 203, 203);
+    --task-bg: rgb(177, 232, 172);
+    --task-hover: rgb(192, 255, 186);
+    --edit-btn: rgb(254, 145, 254);
+    --delete-btn: rgb(238, 243, 93);
+    --accent-yellow: rgb(246, 231, 31);
+    --accent-pink:rgb(148, 29, 142);
+    --text-brown: brown;
+    --completed-bg: rgb(210, 210, 210);
+    --completed-blur: rgba(255, 255, 255, 0.6);
+}
+
+* {
+    background-color: var(--bg-body);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5em auto;
+     width:90%; 
+     max-width:900px;
+    justify-content: center;
+    background-color: var(--bg-main);
+    border-radius: 0.5em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2),
+                0 6px 20px rgba(217, 55, 55, 0.19);
+    padding: 2em;
+}
+
+/* Title */
+#h1tag {
+    color: var(--text-brown);
+    background-color: var(--bg-main);
+}
+
+/* Input section */
+.input-button-merge {
+    background-color: var(--bg-main);
+    display: flex;
+    width: auto;
+    height: auto;
+    gap: 0.5em;
+}
+
+#input-field {
+    font-size: 1.5em;
+    height: auto;
+    width: 100%;
+    border-radius: 0.3em;
+    border: none;
+    padding: 0.5em;
+    
+}
+
+#addbutton {
+    background-color: var(--accent-yellow);
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 0.3em 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 0.3em;
+    transition: 0.3s ease;
+    width: auto;
+}
+#addbutton:hover {
+    background-color:var(--accent-yellow);
+    transform: scale(1.05);
+}
+
+/* Temprory Message */
+.message-class {
+    color: white;
+    background-color: rgb(255, 174, 0);
+    padding: 3em;
+    border-radius: 0.3125em;
+    text-align: center;
+    font-weight: bold;
+    font-size: 2.2em;
+    margin-bottom: 1em;
+}
+
+/* List container */
+#list-id {
+    background-color: var(--bg-main);
+    border-radius: 0.5em;
+    padding: 2em;
+}
